@@ -23,4 +23,4 @@ Now you should install **LapisDB** itself. To do so, just install it from npm.
 npm install --save lapisdb
 ```
 
-Now you can proceed with other tutorials like [Creating a model]()
+Now you can proceed with other tutorials like [Creating a datastore](https://github.com/kekland/lapisdb/wiki/Creating-a-datastore)
